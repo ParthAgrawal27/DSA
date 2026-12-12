@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/ParthAgrawal27/DSA/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/ParthAgrawal27/DSA/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/ParthAgrawal27/DSA/tree/master/0067-add-binary) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/ParthAgrawal27/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1390-four-divisors](https://github.com/ParthAgrawal27/DSA/tree/master/1390-four-divisors) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/ParthAgrawal27/DSA/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1622-fancy-sequence](https://github.com/ParthAgrawal27/DSA/tree/master/1622-fancy-sequence) |
