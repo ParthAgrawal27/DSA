@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3701-compute-alternating-sum](https://github.com/ParthAgrawal27/DSA/tree/master/3701-compute-alternating-sum) |
 | [3731-find-missing-elements](https://github.com/ParthAgrawal27/DSA/tree/master/3731-find-missing-elements) |
 | [3838-weighted-word-mapping](https://github.com/ParthAgrawal27/DSA/tree/master/3838-weighted-word-mapping) |
+| [3895-count-digit-appearances](https://github.com/ParthAgrawal27/DSA/tree/master/3895-count-digit-appearances) |
 | [3925-concatenate-array-with-reverse](https://github.com/ParthAgrawal27/DSA/tree/master/3925-concatenate-array-with-reverse) |
 ## Math
 |  |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3783-mirror-distance-of-an-integer](https://github.com/ParthAgrawal27/DSA/tree/master/3783-mirror-distance-of-an-integer) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/ParthAgrawal27/DSA/tree/master/3857-minimum-cost-to-split-into-ones) |
 | [3894-traffic-signal-color](https://github.com/ParthAgrawal27/DSA/tree/master/3894-traffic-signal-color) |
+| [3895-count-digit-appearances](https://github.com/ParthAgrawal27/DSA/tree/master/3895-count-digit-appearances) |
 | [3945-digit-frequency-score](https://github.com/ParthAgrawal27/DSA/tree/master/3945-digit-frequency-score) |
 ## Greedy
 |  |
